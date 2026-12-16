@@ -1,0 +1,18 @@
+{
+  "demo": true,
+  "issue": "BACK1-4",
+  "cases": [
+    {
+      "name": "first delivery",
+      "processed": true
+    },
+    {
+      "name": "duplicate delivery",
+      "processed": false
+    },
+    {
+      "name": "invalid signature",
+      "status": 401
+    }
+  ]
+}
